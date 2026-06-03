@@ -1,0 +1,50 @@
+.conteiner{
+    background: grey;
+    padding: 5px;
+    margin: 15px;
+    display: flex;
+}
+.item{
+    background-color: white;
+    padding: 10px;
+    margin: 20px;
+    border-radius: 20px;
+}
+table{
+    background-color: white;
+}
+.conteiner2{
+    color: darkslateblue;
+}
+form{
+    background-color: gray;
+}
+h2{
+    border: white;
+    border-radius: 5px;
+}
+ul {     list-style-type: none; }
+.conteiner3{
+
+    border:10px solid black;
+    background-color: white;
+    border-radius: 5px;
+    width: 355px;
+    padding: 5px;
+    margin: 10PX;
+}
+.conteiner4{
+    background: black;
+    border: white;
+}
+.button{
+    color: white;
+    border: 5px solid lightblue;
+    background: lightblue;
+    border-radius: 5px;
+}
+.button2{
+    border:5px solid grey;
+    border-radius: 5px;
+    background-color: grey;
+}
